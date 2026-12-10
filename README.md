@@ -17,24 +17,54 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="50%">
-      <strong>Sinners</strong><br>
+    <td align="center" valign="top" width="50%">
+      <a href="https://www.rsp.com.au/our-work/filmography/sinners/">
+        <img src="https://www.rsp.com.au/wp-content/uploads/resized/2025/06/e3ae8be61e5196b986e387f513007630_1280x720-1080x600-c-default.jpg" alt="" width="280"><br>
+        <strong>Sinners</strong>
+      </a><br>
       Face replacement and performance transfer<br>
       <a href="https://iamsg08.github.io/sin/">Case study</a> · <a href="https://www.rsp.com.au/our-work/filmography/sinners/">RSP crew credits</a>
     </td>
-    <td align="center" width="50%">
-      <strong>Allianz: Care Never Gives Up</strong><br>
+    <td align="center" valign="top" width="50%">
+      <a href="https://www.rsp.com.au/our-work/filmography/allianz-care-never-gives-up/">
+        <img src="https://www.rsp.com.au/wp-content/uploads/resized/2026/07/adrift_aa150_comp_comp_v024.1104_1-1080x600-c-default.jpg" alt="" width="280"><br>
+        <strong>Allianz: Care Never Gives Up</strong>
+      </a><br>
       Machine Learning Artist, face replacement<br>
       <a href="https://www.rsp.com.au/our-work/filmography/allianz-care-never-gives-up/">RSP crew credits</a>
     </td>
   </tr>
   <tr>
-    <td align="center"><strong><a href="https://www.rsp.com.au/our-work/filmography/apex/">Apex</a></strong><br>Feature film</td>
-    <td align="center"><strong><a href="https://www.rsp.com.au/our-work/filmography/war-machine/">War Machine</a></strong><br>Feature film</td>
+    <td align="center" valign="top">
+      <a href="https://www.rsp.com.au/our-work/filmography/apex/">
+        <img src="https://www.rsp.com.au/wp-content/uploads/resized/2026/04/Untitled-1-01-01-1080x600-c-default.jpg" alt="" width="280"><br>
+        <strong>Apex</strong>
+      </a><br>
+      Feature film
+    </td>
+    <td align="center" valign="top">
+      <a href="https://www.rsp.com.au/our-work/filmography/war-machine/">
+        <img src="https://www.rsp.com.au/wp-content/uploads/resized/2026/03/WAM-01-1080x600-c-default.jpg" alt="" width="280"><br>
+        <strong>War Machine</strong>
+      </a><br>
+      Feature film
+    </td>
   </tr>
   <tr>
-    <td align="center"><strong><a href="https://www.rsp.com.au/our-work/filmography/the-bluff/">The Bluff</a></strong><br>Feature film</td>
-    <td align="center"><strong><a href="https://www.rsp.com.au/our-work/filmography/monarch-legacy-of-monsters-season-2/">Monarch: Legacy of Monsters</a></strong><br>Television · Season 2</td>
+    <td align="center" valign="top">
+      <a href="https://www.rsp.com.au/our-work/filmography/the-bluff/">
+        <img src="https://www.rsp.com.au/wp-content/uploads/resized/2026/03/Bluff-01-1080x600-c-default.jpg" alt="" width="280"><br>
+        <strong>The Bluff</strong>
+      </a><br>
+      Feature film
+    </td>
+    <td align="center" valign="top">
+      <a href="https://www.rsp.com.au/our-work/filmography/monarch-legacy-of-monsters-season-2/">
+        <img src="https://www.rsp.com.au/wp-content/uploads/resized/2026/03/Untitled-design-2-1080x600-c-default.jpg" alt="" width="280"><br>
+        <strong>Monarch: Legacy of Monsters</strong>
+      </a><br>
+      Television · Season 2
+    </td>
   </tr>
 </table>
 
