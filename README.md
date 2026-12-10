@@ -66,5 +66,5 @@
 <h2 align="center">GitHub activity</h2>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=iamsg08&amp;theme=transparent" alt="Total contributions, current streak, and longest streak">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=iamsg08&amp;theme=transparent&amp;disable_animations=true" alt="Total contributions, current streak, and longest streak">
 </p>
