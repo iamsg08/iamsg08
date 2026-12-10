@@ -40,7 +40,6 @@
 
 - **Hide Google AI** hides Gemini controls, Upgrade buttons, and AI Mode entry points in supported Google pages. [Repository](https://github.com/iamsg08/hide-google-ai)
 - **Graham** is a local S&P 500 screener for learning stock metrics and narrowing down companies to research. [Repository](https://github.com/iamsg08/graham)
-- **Programming skills in Australia** analyzes job listings to see which programming skills employers asked for. [Repository](https://github.com/iamsg08/Most-In-demand-Programming-skill-in-Australia)
 
 ## Toolbox
 
