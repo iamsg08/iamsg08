@@ -100,7 +100,8 @@
 </p>
 
 <p align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=python,js,databricks,pyspark,powerbi" alt="" width="205">
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=python,js,databricks,pyspark" alt="" width="163">
+  <img src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/24f1db8bdfab951c25db591772140d2f4ec5bc1e/SVG/Power-BI.svg" alt="" width="24" height="32">
   <img src="https://api.iconify.design/lucide/database.svg?color=%236b88ad" alt="" width="28" height="28"><br>
   Python · JavaScript · Databricks · PySpark · Power BI · SQL
 </p>
