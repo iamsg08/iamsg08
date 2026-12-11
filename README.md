@@ -92,10 +92,18 @@
 <h2 align="center">Toolbox</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,js" alt="" width="132">
+  <img src="https://comfy.org/favicon.svg" alt="" width="36">
+  <img src="https://cdn.simpleicons.org/nuke/B68000" alt="" width="28">
+  <img src="https://cdn.simpleicons.org/autodeskmaya" alt="" width="28">
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=pytorch" alt="" width="36"><br>
+  ComfyUI · Nuke · Maya · PyTorch · Computer vision
 </p>
 
-<p align="center">Python · PyTorch · Computer vision · ComfyUI · JavaScript · SQL</p>
+<p align="center">
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=python,js,databricks,pyspark,powerbi" alt="" width="205">
+  <img src="https://api.iconify.design/lucide/database.svg?color=%236b88ad" alt="" width="28" height="28"><br>
+  Python · JavaScript · Databricks · PySpark · Power BI · SQL
+</p>
 
 <h2 align="center">GitHub activity</h2>
 
