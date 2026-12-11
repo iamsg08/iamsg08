@@ -108,6 +108,21 @@
 
 <h2 align="center">GitHub activity</h2>
 
+<!-- repository-counts:start -->
+<table align="center">
+  <tr>
+    <th align="center" width="100">Public repos</th>
+    <th align="center" width="100">Private repos</th>
+    <th align="center" width="100">Total repos</th>
+  </tr>
+  <tr>
+    <td align="center"><strong>4</strong></td>
+    <td align="center"><strong>17</strong></td>
+    <td align="center"><strong>21</strong></td>
+  </tr>
+</table>
+<!-- repository-counts:end -->
+
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=iamsg08&amp;theme=transparent&amp;disable_animations=true" alt="Total contributions, current streak, and longest streak">
 </p>
