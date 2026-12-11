@@ -126,3 +126,10 @@
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=iamsg08&amp;theme=transparent&amp;disable_animations=true" alt="Total contributions, current streak, and longest streak">
 </p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contribution-snake-dark.svg">
+    <img src="./assets/contribution-snake.svg" alt="Animated snake collecting squares from my GitHub contribution graph" width="600">
+  </picture>
+</p>
