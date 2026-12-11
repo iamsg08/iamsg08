@@ -91,6 +91,10 @@
 
 <h2 align="center">Toolbox</h2>
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,js" alt="" width="132">
+</p>
+
 <p align="center">Python · PyTorch · Computer vision · ComfyUI · JavaScript · SQL</p>
 
 <h2 align="center">GitHub activity</h2>
