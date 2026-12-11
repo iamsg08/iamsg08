@@ -12,7 +12,8 @@
 <h2 align="center">Film &amp; VFX</h2>
 
 <p align="center">
-  <a href="https://iamsg08.github.io/experience/">Experience and selected productions</a>
+  Selected credits and projects from my broader VFX work at Rising Sun Pictures across feature films, television, and commercials.<br>
+  <a href="https://iamsg08.github.io/experience/">More about my VFX work</a>
 </p>
 
 <table align="center">
@@ -22,6 +23,8 @@
         <img src="https://www.rsp.com.au/wp-content/uploads/resized/2025/06/e3ae8be61e5196b986e387f513007630_1280x720-1080x600-c-default.jpg" alt="" width="280"><br>
         <strong>Sinners</strong>
       </a><br>
+      <strong><a href="https://www.oscars.org/oscars/ceremonies/2026">2026 Academy Award nomination for Visual Effects</a></strong><br>
+      Credited RSP crew member<br>
       Face replacement and performance transfer<br>
       <a href="https://iamsg08.github.io/sin/">Case study</a> · <a href="https://www.rsp.com.au/our-work/filmography/sinners/">RSP crew credits</a>
     </td>
@@ -30,7 +33,9 @@
         <img src="https://www.rsp.com.au/wp-content/uploads/resized/2026/07/adrift_aa150_comp_comp_v024.1104_1-1080x600-c-default.jpg" alt="" width="280"><br>
         <strong>Allianz: Care Never Gives Up</strong>
       </a><br>
-      Machine Learning Artist, face replacement<br>
+      <strong><a href="https://aeaf.tv/hall-of-fame/aeaf-awards-2026-winners">2026 AEAF Special Merit Award in Commercials VFX</a></strong><br>
+      Credited Machine Learning Artist<br>
+      Face replacement<br>
       <a href="https://www.rsp.com.au/our-work/filmography/allianz-care-never-gives-up/">RSP crew credits</a>
     </td>
   </tr>
@@ -74,7 +79,7 @@
 
 <p align="center">
   <strong><a href="https://www.televisionacademy.com/news/features/awards-news/260903-est-recipients">2026 Engineering, Science &amp; Technology Emmy</a></strong><br>
-  The Television Academy recognized Rising Sun Pictures and its collaborators for AI-based face replacement and performance-preserving post-production transformation.
+  I was part of Rising Sun Pictures’ machine learning team when the studio and its collaborators received the award for AI-based face replacement and performance-preserving post-production transformation.
 </p>
 
 <h2 align="center">Featured projects</h2>
