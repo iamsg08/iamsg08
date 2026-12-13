@@ -122,8 +122,8 @@
   </tr>
   <tr>
     <td align="center"><strong>4</strong></td>
-    <td align="center"><strong>17</strong></td>
-    <td align="center"><strong>21</strong></td>
+    <td align="center"><strong>18</strong></td>
+    <td align="center"><strong>22</strong></td>
   </tr>
 </table>
 <!-- repository-counts:end -->
