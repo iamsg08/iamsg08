@@ -24,30 +24,23 @@
 
 <h3 align="center">Selected highlights</h3>
 
-<table align="center">
-  <tr>
-    <td align="center" valign="top" width="33%">
-      <strong><a href="https://www.rsp.com.au/our-work/filmography/sinners/">Sinners</a></strong><br>
-      <strong><a href="https://www.oscars.org/oscars/ceremonies/2026">2026 Academy Award nomination · Visual Effects</a></strong><br>
-      Credited RSP crew member<br>
-      Face replacement and performance transfer<br>
-      <a href="https://iamsg08.github.io/sin/">Case study</a> · <a href="https://www.rsp.com.au/our-work/filmography/sinners/">RSP crew credits</a>
-    </td>
-    <td align="center" valign="top" width="33%">
-      <strong><a href="https://movies.disney.com/avengers-doomsday">Avengers: Doomsday</a></strong><br>
-      <strong>Pre-production contribution</strong><br>
-      Rapid post-visualisation workflow for previewing the character's masked appearance<br>
-      <a href="https://iamsg08.github.io/experience/#rising-sun-pictures">My VFX work</a>
-    </td>
-    <td align="center" valign="top" width="33%">
-      <strong><a href="https://www.rsp.com.au/our-work/filmography/allianz-care-never-gives-up/">Allianz: Care Never Gives Up</a></strong><br>
-      <strong><a href="https://aeaf.tv/hall-of-fame/aeaf-awards-2026-winners">2026 AEAF Special Merit Award · Commercials VFX</a></strong><br>
-      Credited Machine Learning Artist<br>
-      Face replacement<br>
-      <a href="https://www.rsp.com.au/our-work/filmography/allianz-care-never-gives-up/">RSP crew credits</a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <strong><a href="https://www.rsp.com.au/our-work/filmography/sinners/">Sinners</a></strong> · <strong><a href="https://www.oscars.org/oscars/ceremonies/2026">2026 Academy Award nomination for Visual Effects</a></strong><br>
+  Credited RSP crew member · Face replacement and performance transfer<br>
+  <a href="https://iamsg08.github.io/sin/">Case study</a> · <a href="https://www.rsp.com.au/our-work/filmography/sinners/">RSP crew credits</a>
+</p>
+
+<p align="center">
+  <strong><a href="https://movies.disney.com/avengers-doomsday">Avengers: Doomsday</a></strong> · <strong>Pre-production contribution</strong><br>
+  Rapid post-visualisation workflow for previewing the character's masked appearance<br>
+  <a href="https://iamsg08.github.io/experience/#rising-sun-pictures">My VFX work</a>
+</p>
+
+<p align="center">
+  <strong><a href="https://www.rsp.com.au/our-work/filmography/allianz-care-never-gives-up/">Allianz: Care Never Gives Up</a></strong> · <strong><a href="https://aeaf.tv/hall-of-fame/aeaf-awards-2026-winners">2026 AEAF Special Merit Award in Commercials VFX</a></strong><br>
+  Credited Machine Learning Artist · Face replacement<br>
+  <a href="https://www.rsp.com.au/our-work/filmography/allianz-care-never-gives-up/">RSP crew credits</a>
+</p>
 
 <p align="center">
   <a href="https://www.rsp.com.au/our-work/filmography/apex/">Apex</a> ·
