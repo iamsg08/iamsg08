@@ -105,8 +105,8 @@
   </tr>
   <tr>
     <td align="center"><strong>4</strong></td>
-    <td align="center"><strong>23</strong></td>
-    <td align="center"><strong>27</strong></td>
+    <td align="center"><strong>24</strong></td>
+    <td align="center"><strong>28</strong></td>
   </tr>
 </table>
 <!-- repository-counts:end -->
