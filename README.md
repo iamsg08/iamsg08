@@ -104,8 +104,8 @@
     <th align="center" width="100">Total repos</th>
   </tr>
   <tr>
-    <td align="center"><strong>4</strong></td>
-    <td align="center"><strong>25</strong></td>
+    <td align="center"><strong>3</strong></td>
+    <td align="center"><strong>26</strong></td>
     <td align="center"><strong>29</strong></td>
   </tr>
 </table>
